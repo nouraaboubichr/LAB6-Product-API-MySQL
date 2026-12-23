@@ -74,21 +74,4 @@ Pour valider la persistance, démarrez le serveur avec MySQL, importez
 l'ordre (sur une base de démonstration initialisée). Vérifiez les lignes dans
 Workbench : `SELECT * FROM lab_product.products;` et
 `SELECT * FROM lab_product.categories;`.
-
-## 5. Git
-
-```bash
-git init
-git add .
-git commit -m "Initial commit - LAB 6 Node MySQL"
-```
-
-Le fichier .env et node_modules sont ignorés. Le ZIP contient .env.example
-et package-lock.json pour faciliter l'installation.
-
-## Validation de la livraison
-
-Tests automatisés exécutés avec réussite dans l'environnement de préparation.
-Le serveur MySQL réel n'a pas été validé dans cet environnement (les sockets
-Unix requis au démarrage de MySQL y sont interdits). Les essais d'intégration
-avec MySQL doivent être effectués après installation locale.
+<img width="853" height="445" alt="image" src="https://github.com/user-attachments/assets/ecf3d226-c6b0-409e-bdc3-396e4c920539" />
