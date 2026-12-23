@@ -1,0 +1,11 @@
+const router=require('express').Router();
+const c=require('../controllers/productController');
+const {idRule,productRules,transactionRules,searchRules,validate}=require('../middlewares/validation');
+router.get('/search',searchRules,validate,c.search);
+router.post('/with-category',transactionRules,validate,c.createWithCategory);
+router.get('/',c.getAll);
+router.get('/:id',idRule,validate,c.getOne);
+router.post('/',productRules,validate,c.create);
+router.put('/:id',idRule,productRules,validate,c.update);
+router.delete('/:id',idRule,validate,c.remove);
+module.exports=router;
